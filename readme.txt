@@ -31,7 +31,7 @@ Use cases:
 = Setup =
 
 1. Install and activate the plugin.
-2. Get a free API key at [apogeoapi.com](https://apogeoapi.com) (1,000 requests / month, no credit card).
+2. Create an account at [apogeoapi.com](https://apogeoapi.com), choose a plan (30-day free trial, card required) and copy your API key.
 3. Go to **Settings → ApogeoAPI** and paste your key.
 4. Use any shortcode in a post or page.
 
@@ -39,9 +39,9 @@ Use cases:
 
 Responses are cached server-side via WP transients. Default TTL: 4 hours (matches the ApogeoAPI exchange-rate refresh cadence). Configurable in Settings.
 
-= Free tier =
+= Plans =
 
-1,000 requests per month forever. Plus a 14-day full trial of paid features (cities, IP geo, exchange rates) on signup.
+Every plan starts with a 30-day free trial (card required), then from $9/month, and includes cities, IP geolocation and exchange rates.
 
 == Installation ==
 
@@ -54,11 +54,11 @@ Responses are cached server-side via WP transients. Default TTL: 4 hours (matche
 
 = Is this free? =
 
-The plugin is free and open source (MIT). It calls the ApogeoAPI service, which has a free tier of 1,000 requests / month forever.
+The plugin is free and open source (MIT). It calls the ApogeoAPI service, which is paid: 30-day free trial, then from $9/month.
 
 = How do I get an API key? =
 
-Sign up at [apogeoapi.com](https://apogeoapi.com). No credit card required.
+Sign up at [apogeoapi.com](https://apogeoapi.com) and choose a plan. The 30-day free trial needs a card; nothing is charged if you cancel before it ends.
 
 = Does this work behind Cloudflare / a reverse proxy? =
 

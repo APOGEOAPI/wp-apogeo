@@ -50,7 +50,7 @@ class ApogeoAPI_Admin {
 			'apogeoapi_main',
 			__( 'API Configuration', 'apogeoapi' ),
 			function () {
-				echo '<p>' . esc_html__( 'Get a free API key at apogeoapi.com (1,000 requests / month, no credit card).', 'apogeoapi' ) . '</p>';
+				echo '<p>' . esc_html__( 'Get an API key at apogeoapi.com (30-day free trial, card required).', 'apogeoapi' ) . '</p>';
 			},
 			'apogeoapi-settings'
 		);
